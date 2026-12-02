@@ -1,0 +1,6 @@
+{
+  "name": "AuraWave DSP — Optimasi Ukuran Jendela FFT untuk Deteksi Perintah Suara (NRP 22)",
+  "description": "Aplikasi web analisis sinyal digital (DSP) berbasis browser untuk optimasi ukuran jendela FFT dan fungsi window pada deteksi perintah suara dengan integrasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
